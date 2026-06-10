@@ -1,0 +1,19 @@
+{
+  "name": "meigenai-io",
+  "version": "0.1.0",
+  "description": "Metadata and integration helper package for https://meigenai.io, focused on Meigen AI publishing and website workflows.",
+  "homepage": "https://meigenai.io",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/youram470-art/meigenai-io-npm.git"
+  },
+  "bugs": {
+    "url": "https://github.com/youram470-art/meigenai-io-npm/issues"
+  },
+  "license": "MIT",
+  "main": "index.js",
+  "files": [
+    "index.js",
+    "README.md"
+  ]
+}
